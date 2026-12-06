@@ -1,0 +1,4 @@
+bin/
+bin-test/
+grades.txt
+.DS_Store
